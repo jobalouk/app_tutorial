@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epic Quest - Le Jeu d'Aventure Ultime</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">EPIC QUEST</div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#telechargement">Télécharger</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenue dans Epic Quest</h1>
+            <p class="hero-subtitle">Embarquez pour l'aventure de votre vie dans un monde fantastique épique</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Jouer Maintenant</button>
+                <button class="btn btn-secondary">Voir la Bande-Annonce</button>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="fonctionnalites" class="features">
+        <div class="container">
+            <h2 class="section-title">Caractéristiques du Jeu</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Gameplay Immersif</h3>
+                    <p>Des mécaniques de jeu fluides et intuitives pour une expérience inoubliable</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Monde Ouvert</h3>
+                    <p>Explorez un vaste univers rempli de mystères et de défis</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚔️</div>
+                    <h3>Combat Épique</h3>
+                    <p>Affrontez des boss légendaires avec un système de combat dynamique</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Graphismes Époustouflants</h3>
+                    <p>Des visuels magnifiques qui donnent vie à chaque détail</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Mode Multijoueur</h3>
+                    <p>Jouez avec vos amis en coopération ou affrontez-les en PvP</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📖</div>
+                    <h3>Histoire Captivante</h3>
+                    <p>Une narration profonde avec des choix qui façonnent votre destinée</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerie" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galerie</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="gallery-placeholder">Screenshot 1</div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="gallery-placeholder">Screenshot 2</div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="gallery-placeholder">Screenshot 3</div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <div class="gallery-placeholder">Screenshot 4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="telechargement" class="download">
+        <div class="container">
+            <h2 class="section-title">Télécharger Maintenant</h2>
+            <p class="download-subtitle">Disponible sur toutes les plateformes</p>
+            <div class="platform-buttons">
+                <button class="platform-btn">
+                    <span class="platform-icon">🪟</span>
+                    <div>
+                        <div class="platform-name">Windows</div>
+                        <div class="platform-detail">Windows 10/11</div>
+                    </div>
+                </button>
+                <button class="platform-btn">
+                    <span class="platform-icon">🍎</span>
+                    <div>
+                        <div class="platform-name">macOS</div>
+                        <div class="platform-detail">macOS 11+</div>
+                    </div>
+                </button>
+                <button class="platform-btn">
+                    <span class="platform-icon">🐧</span>
+                    <div>
+                        <div class="platform-name">Linux</div>
+                        <div class="platform-detail">Ubuntu/Debian</div>
+                    </div>
+                </button>
+                <button class="platform-btn">
+                    <span class="platform-icon">🎮</span>
+                    <div>
+                        <div class="platform-name">Consoles</div>
+                        <div class="platform-detail">PS5/Xbox</div>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1000000">0</div>
+                    <div class="stat-label">Joueurs Actifs</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Heures de Gameplay</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Quêtes Uniques</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% Satisfaits</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Epic Quest</h3>
+                    <p>L'aventure commence ici</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Réseaux Sociaux</h4>
+                    <div class="social-links">
+                        <a href="#">Twitter</a>
+                        <a href="#">Discord</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Epic Quest. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
